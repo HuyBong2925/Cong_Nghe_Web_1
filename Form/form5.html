@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nhấn tab đổi chữ in hoa</title>
+    <script>
+         function Chuhoa() {
+            var st=document.f1.t1.value;
+            document.f1.t2.value=st.toUpperCase();
+        }
+    </script>
+</head>
+<body>
+    <h1>Nhấn Tab để chuyển qua in hoa</h1>
+    <form name=f1 method="" action="">
+        <input type=text name=t1 value="" onBlur="Chuhoa()">
+        <input type=text name=t2 value="">
+    </form>
+</body>
+</html>

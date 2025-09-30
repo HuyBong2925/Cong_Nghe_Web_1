@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Form ví dụ</title>
+  <style>
+    body {
+      background-color: #50aeae;
+      font-family: Arial;
+    }
+
+    .form-container {
+      width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      color: red;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    table {
+      margin: 0 auto;
+    }
+
+    td {
+      padding: 6px;
+    }
+
+    input[type="text"],
+    textarea,
+    input[type="file"] {
+      width: 200px;
+    }
+
+    .buttons {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      padding: 5px 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>VÍ DỤ VỀ TẠO FORM</h2>
+
+    <form>
+      <table>
+        <tr>
+          <td>Text box:</td>
+          <td><input type="text" name="text1"></td>
+        </tr>
+        <tr>
+          <td>Text Area:</td>
+          <td><textarea name="textarea1" rows="3" cols="22"></textarea></td>
+        </tr>
+        <tr>
+          <td>File box:</td>
+          <td><input type="file" name="file1"></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><input type="radio" name="gender"> Radio button</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><input type="checkbox" name="check1"> Check box</td>
+        </tr>
+      </table>
+
+      <div class="buttons">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
